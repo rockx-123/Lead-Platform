@@ -155,7 +155,8 @@ Example response:
 3. **Frontend** — Render → New → Static Site → connect the repo, root directory `frontend`, build command `npm install && npm run build`, publish directory `dist`. Set `VITE_API_URL` to your backend's Render URL + `/api`.
 4. Update the backend's `CLIENT_ORIGINS` env var with the final frontend URL and redeploy the backend so CORS allows it.
 
-**Live app:** _add URL here after deploying_
+**Live app:** https://lead-platform-1-px9h.onrender.com
+**API base URL:** https://lead-platform-hn6y.onrender.com/api
 **Demo credentials:**
 - Admin — `admin@digitalheroes.test` / `Admin@12345`
 - Member — `member@digitalheroes.test` / `Member@12345`
